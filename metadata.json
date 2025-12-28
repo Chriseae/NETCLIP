@@ -1,0 +1,8 @@
+{
+  "name": "Netclip - African Content Hub",
+  "description": "A mobile-first streaming platform delivering authentic African stories from Nollywood, Ethiopia, and East Africa with AI-assisted features.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
